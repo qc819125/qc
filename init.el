@@ -1,3 +1,4 @@
+(add-to-list 'warning-suppress-types '(files missing-lexbind-cookie))
 ;(global-unset-key (kbd "C-SPC"))
 ;(global-unset-key (kbd "RET"))
 ;(global-unset-key (kbd "C-g"))
